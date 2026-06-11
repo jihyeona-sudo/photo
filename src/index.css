@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;500;700;800&family=Inter:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Bricolage Grotesque", sans-serif;
+  --font-mono: "Space Mono", monospace;
+  
+  --color-candy-pink: #FFD6F9;
+  --color-slime-green: #D2FABE;
+  --color-electric-purple: #A833FF;
+  --color-cyber-yellow: #FFF000;
+  --color-brand-magenta: #ad009c;
+  --color-neutral-dark: #121212;
+  --color-soft-bg: #fcf9f8;
+}
+
+/* Base style setups for authentic Y2K aesthetic */
+body {
+  background-color: var(--color-soft-bg);
+  font-family: var(--font-sans);
+  color: var(--color-neutral-dark);
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23ad009c' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-11.314l.707.707m11.314 11.314l.707.707'%3E%3C/path%3E%3Cpath d='M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z'/%3E%3C/svg%3E"), auto;
+}
+
+/* Custom glitter star sparkles background stream or animations */
+@keyframes border-pulse {
+  0%, 100% { border-color: #121212; }
+  50% { border-color: #ad009c; }
+}
+
+@keyframes wiggle {
+  0%, 100% { transform: rotate(-1deg); }
+  50% { transform: rotate(1.5deg); }
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-wiggle {
+  animation: wiggle 3s ease-in-out infinite;
+}
+
+.animate-marquee {
+  animation: marquee 15s linear infinite;
+}
+
+/* Custom chunky drop shadow class */
+.y2k-shadow {
+  box-shadow: 4px 4px 0px 0px #121212;
+}
+
+.y2k-shadow-lg {
+  box-shadow: 8px 8px 0px 0px #121212;
+}
+
+.y2k-shadow-primary {
+  box-shadow: 4px 4px 0px 0px #ad009c;
+}
+
+.y2k-shadow-yellow {
+  box-shadow: 4px 4px 0px 0px #FFF000;
+}
+
+/* Interactive push button press transition */
+.y2k-btn-push {
+  transition: all 0.1s ease;
+}
+
+.y2k-btn-push:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px 0px #121212;
+}
+
+/* Hide default input outlines for retro feels */
+input:focus {
+  outline: none;
+}
